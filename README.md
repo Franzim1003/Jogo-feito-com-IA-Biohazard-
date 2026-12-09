@@ -1,4 +1,5 @@
 # BIOHAZARD: PROTOCOL 3D
+link do jogo: https://franzim1003.github.io/Jogo-feito-com-IA-Biohazard-/
 
 Jogo de terror e sobrevivência (*survival horror*) em primeira pessoa, rodando 100% no navegador, com motor 3D em WebGL puro — sem engines ou bibliotecas externas. Inspirado nos jogos clássicos de Resident Evil do PS2.
 
