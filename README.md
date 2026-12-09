@@ -36,17 +36,3 @@ biohazard-protocol-3d/
 └── index.html   # jogo inteiro: HTML, CSS e JS (WebGL) num único arquivo autocontido
 ```
 
-O jogo é intencionalmente um único arquivo autocontido, sem dependências externas e sem passo de build — todas as texturas são geradas por código via Canvas 2D em tempo de execução (não há imagens externas).
-
-## Status atual
-
-**Já implementado**
-- Motor 3D em WebGL (raycasting próprio) com lanterna dinâmica
-- 5 fases, inventário, combinação de ervas, chaves, arquivos de lore
-- Inimigos: Zumbi, Cão Mutante, Hunter e o chefe Proto-Tyrant
-- HUD estilo PS2 (status/ECG, pontuação Mercenaries, combo)
-- Zumbis e armas com texturas/sombreamento (substituindo os blocos de cor sólida originais)
-- Baús de Loot (um na Fase 1 e um na Fase 2) com munição, erva ou bateria de lanterna
-
-**Pendente**
-- Câmera em terceira pessoa (estilo Resident Evil): exige reestruturar o motor para posicionar a câmera atrás do jogador e desenhar um modelo do personagem. Ainda não iniciado.
